@@ -1,12 +1,10 @@
 <!-- mcp-name: io.github.CSOAI-ORG/iso-42001-ai-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/iso-42001-ai-mcp.html)
 
 # Iso 42001 Ai MCP
 
 > **⚖️ Built by [MEOK AI Labs](https://meok.ai) / [CSOAI](https://csoai.org).** Need this applied to _your_ system fast? Book a 30-min Founder Office Hour (£29) → **https://meok.ai/work** · Full governance platform → **https://meok.ai**
 
 [![MEOK AI Labs](https://img.shields.io/badge/MEOK-AI%20Labs-667eea)](https://meok.ai)
-[![PAYG enabled](https://img.shields.io/badge/PAYG-%C2%A30.05%2Fcall-7c3aed?logo=stripe&logoColor=white&labelColor=1a1a2e)](https://councilof.ai/payg)
 [![GSPC](https://img.shields.io/badge/GSPC-UNMEASURED-9ca3af)](https://councilof.ai/api/gspc)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PyPI](https://img.shields.io/badge/PyPI-Install-3775a9)](https://pypi.org/project/iso_42001_ai_mcp/)
@@ -44,9 +42,6 @@ export MEOK_PAYG_KEY="your_topup_token"
 - **£0.05/call default** (configurable via `MEOK_PAYG_RATE_GBP`).
 - **USDC on Base L2 accepted** — set `MEOK_X402_RECEIVER` and pay via stablecoin.
 - **Backward-compatible** — when `MEOK_PAYG_KEY` is unset, behaviour is unchanged.
-
-**Get a token**: [councilof.ai/payg](https://councilof.ai/payg) (£10 / £50 / £200 top-up tiers).
-
 
 ## ✨ Features
 
@@ -100,7 +95,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 <p align="center">
   <sub>Built with 💜 by <a href="https://meok.ai">MEOK AI Labs</a> · UK Companies House 16939677</sub>
 </p>
-
 
 ## Configuration
 
