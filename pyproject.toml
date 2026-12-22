@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "iso-42001-ai-mcp"
-version = "1.1.10"
+version = "1.1.11"
 readme = "README.md"
 description = "AI-powered iso 42001 ai MCP server for agents. Supports audit management system, assess ai risk, generate policy template. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -28,6 +28,7 @@ packages = ["."]
 only-include = ["server.py"]
 
 [project.scripts]
+iso-42001-ai-mcp = "server:main"
 iso_42001_ai_mcp = "server:main"
 
 [tool.pytest.ini_options]
