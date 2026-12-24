@@ -28,8 +28,8 @@ from mcp.server.fastmcp import FastMCP
 import sys, os
 sys.path.insert(0, os.path.expanduser("~/clawd/meok-labs-engine/shared"))
 try:
-    from auth_middleware import check_access, get_tier_from_api_key, Tier, TIER_LIMITS
-    from compliance_neural import ComplianceNeuralNet
+    from .auth_middleware import check_access, get_tier_from_api_key, Tier, TIER_LIMITS
+    from .compliance_neural import ComplianceNeuralNet
     AUTH_AVAILABLE = True
 except ImportError:
     AUTH_AVAILABLE = False
