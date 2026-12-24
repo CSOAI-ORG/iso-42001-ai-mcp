@@ -9,8 +9,8 @@ ENV PYTHONPATH=/app/shared:$PYTHONPATH
 RUN pip install --no-cache-dir mcp httpx
 
 COPY shared/ ./shared/
-COPY server.py .
+COPY iso_42001_ai_mcp ./iso_42001_ai_mcp
 
 EXPOSE 8000
 
-CMD ["python", "server.py"]
+CMD ["python", "-m", "iso_42001_ai_mcp"]
